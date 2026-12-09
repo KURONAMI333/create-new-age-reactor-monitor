@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "newage_reactor_monitor:item/geiger_counter"
+  }
+}

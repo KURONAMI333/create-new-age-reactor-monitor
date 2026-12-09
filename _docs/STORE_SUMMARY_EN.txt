@@ -1,0 +1,1 @@
+Show Create: New Age reactor heat and fuel on Create display boards, trip redstone on heat, and read reactors with a Geiger Counter.

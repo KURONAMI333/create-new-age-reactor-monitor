@@ -1,0 +1,9 @@
+{
+  "item.newage_reactor_monitor.geiger_counter": "Geiger Counter",
+  "newage_reactor_monitor.display_source.reactor_heat": "Reactor Heat",
+  "newage_reactor_monitor.display_source.reactor_fuel": "Reactor Fuel",
+  "newage_reactor_monitor.display_source.reactor_fuel.percent": "Percent",
+  "newage_reactor_monitor.display_source.reactor_fuel.progress_bar": "Progress Bar",
+  "newage_reactor_monitor.display_source.reactor_fuel.mode": "Display",
+  "newage_reactor_monitor.geiger.no_reactor": "No reactor in range"
+}

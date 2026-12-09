@@ -1,0 +1,9 @@
+{
+  "item.newage_reactor_monitor.geiger_counter": "ガイガーカウンター",
+  "newage_reactor_monitor.display_source.reactor_heat": "原子炉の熱",
+  "newage_reactor_monitor.display_source.reactor_fuel": "原子炉の燃料",
+  "newage_reactor_monitor.display_source.reactor_fuel.percent": "割合",
+  "newage_reactor_monitor.display_source.reactor_fuel.progress_bar": "バー",
+  "newage_reactor_monitor.display_source.reactor_fuel.mode": "表示",
+  "newage_reactor_monitor.geiger.no_reactor": "範囲内に原子炉なし"
+}
